@@ -1,3 +1,5 @@
+# csci1420_capstone
+
 This project uses multiple binary classification models to test an EEG Alzheimer dataset.
 We wanted to see if we could predict whether a patient has Alzheimer's disease, in contrast
 to healthy individuals. The models we use are:
@@ -92,5 +94,3 @@ loading and preprocessing, cross-validation, and plotting. The only exceptions a
   https://doi.org/10.1109/CIDM.2014.7008655
 
 - Fiscon, G., Weitschek, E., Cialini, A., Felici, G., Bertolazzi, P., De Salvo, S., Bramanti, A., Bramanti, P., \& De Cola, M. C. (2018). Combining EEG signal processing with supervised methods for Alzheimer's patients classification. \textit{BMC Medical Informatics and Decision Making, 18}, 35. \url{https://doi.org/10.1186/s12911-018-0613-y}
-
-# csci1420_capstone
