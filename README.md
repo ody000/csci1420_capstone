@@ -1,5 +1,7 @@
 # csci1420_capstone
 
+Ziqi Shen
+
 This project uses multiple binary classification models to test an EEG Alzheimer dataset.
 We wanted to see if we could predict whether a patient has Alzheimer's disease, in contrast
 to healthy individuals. The models we use are:
