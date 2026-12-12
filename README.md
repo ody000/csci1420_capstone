@@ -35,7 +35,7 @@ Macbook Pro, one round takes less than 6 minutes for the other models combined, 
 
 ## Setting things up
 
-I directly included the data as CSV files in the `data/` folder. This dataset is publicly available.
+I directly included the data as CSV files in the `data/` folder. This dataset is publicly available; the CSV files were obtained from a public GitHub copy (Yoshihara, 2019; see Citations).
 
 Only `ADvsHCFourier.csv` is used by default; `CASEVsHCFourier.csv` (AD + MCI vs HC) can be
 selected through `DATASET` in `main.py`. The other two files are not used.
@@ -59,7 +59,7 @@ in the terminal. The code will run all the models and generate plots of each mod
 The stage is chosen with the `STAGE` constant at the top of `main.py`. Stage 2 is an upgrade of stage 1
 with better preprocessing and some model add-ons. Output is saved in the `results/` folder.
 
-Results are reproducible with `SEED = 1420`.
+Results are reproducible with `SEED = 1420`. The NN ablation study in the report (Table 2) was run separately and is not included in this code.
 
 ## How the code is organized
 
@@ -95,4 +95,9 @@ loading and preprocessing, cross-validation, and plotting. The only exceptions a
   *2014 IEEE Symposium on Computational Intelligence and Data Mining (CIDM)* (pp. 105–112). IEEE.
   https://doi.org/10.1109/CIDM.2014.7008655
 
-- Fiscon, G., Weitschek, E., Cialini, A., Felici, G., Bertolazzi, P., De Salvo, S., Bramanti, A., Bramanti, P., \& De Cola, M. C. (2018). Combining EEG signal processing with supervised methods for Alzheimer's patients classification. \textit{BMC Medical Informatics and Decision Making, 18}, 35. \url{https://doi.org/10.1186/s12911-018-0613-y}
+- Fiscon, G., Weitschek, E., Cialini, A., Felici, G., Bertolazzi, P., De Salvo, S., Bramanti, A., Bramanti, P., & De Cola, M. C.
+  (2018). Combining EEG signal processing with supervised methods for Alzheimer's patients classification.
+  *BMC Medical Informatics and Decision Making, 18*, 35. https://doi.org/10.1186/s12911-018-0613-y
+
+- Yoshihara, T. (2019). *Alzheimer-s-Classification-EEG* [Computer software and data]. GitHub.
+  https://github.com/tsyoshihara/Alzheimer-s-Classification-EEG (source of the CSV files in `data/`)
