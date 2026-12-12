@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/main.py
+!/models.py
+!/data/
+!/figures/
+!/results/
+
+# System and Python clutter anywhere in the kept folders
+.DS_Store
+__pycache__/
+*.pyc
